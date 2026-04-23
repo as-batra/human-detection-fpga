@@ -49,7 +49,7 @@ Bounding Box Output → SCP back to Mac
 | Resolution | FPS on ARM | Notes                  |
 | ---------- | ---------- | ---------------------- |
 | 640×640    | 1–2 FPS    | Too slow for real-time |
-| 416×416    | 3–4 FPS    | Optimal balance ✅     |
+| 416×416    | 3–4 FPS    | Optimal balance    |
 | 320×320    | 6–8 FPS    | Faster, less accurate  |
 
 - **Confidence tuning:** Tested confidence thresholds (0.3–0.45)
